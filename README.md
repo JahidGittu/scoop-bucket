@@ -12,11 +12,11 @@ Official [Scoop](https://scoop.sh/) bucket for **[GitMultiverse](https://github.
 
 ---
 
-## Video Walkthrough (Bangla)
+## Intro Video (Bangla)
 
-https://github.com/user-attachments/assets/d8a22ead-249c-47b3-afdb-d86ba8c29442
+https://github.com/user-attachments/assets/7f428b77-8ad2-44b0-8a5a-caebbba92751
 
-> **Full HD (1080p):** [Download / Watch `GitMultiverse-Demo-BN-1080p.mp4`](https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.0/GitMultiverse-Demo-BN-1080p.mp4) · বাংলা প্রোডাক্ট ওভারভিউ; বিস্তারিত ফিচার স্ট্যাটাস ও সিকিউরিটি সীমারেখার জন্য মূল [GitMultiverse README](https://github.com/JahidGittu/Git-Multiverse#feature-status-v300) দেখুন।
+> **Full HD (1080p):** [Download / Watch `GitMultiverse-Intro-BN-1080p.mp4`](https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.0/GitMultiverse-Intro-BN-1080p.mp4) · বাংলা প্রোডাক্ট ইন্ট্রো; বিস্তারিত ফিচার স্ট্যাটাস ও সিকিউরিটি সীমারেখার জন্য মূল [GitMultiverse README](https://github.com/JahidGittu/Git-Multiverse#feature-status-v300) দেখুন।
 
 ---
 
