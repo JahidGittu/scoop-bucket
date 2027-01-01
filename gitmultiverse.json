@@ -1,23 +1,23 @@
 {
-    "version": "3.0.11",
+    "version": "3.0.12",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.11/GitMultiverse-Windows-amd64-3.0.11.zip",
+            "url": "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.12/GitMultiverse-Windows-amd64-3.0.12.zip",
             "bin": [
-                "gitm.exe",
                 "gitmultiverse-server.exe",
+                "gitm.exe",
                 "git-interceptor.exe"
             ],
-            "hash": "a28c4799cf5f2edba175b47f382828d353c6c3cb4a9c0bbe72c0ead171042d20"
+            "hash": "03e6809b8aee715845c2551784707ef4688c87e57a608ca9928e9f4eb4242cad"
         },
         "arm64": {
-            "url": "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.11/GitMultiverse-Windows-arm64-3.0.11.zip",
+            "url": "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.12/GitMultiverse-Windows-arm64-3.0.12.zip",
             "bin": [
+                "git-interceptor.exe",
                 "gitmultiverse-server.exe",
-                "gitm.exe",
-                "git-interceptor.exe"
+                "gitm.exe"
             ],
-            "hash": "37821cb3cc0d7ce9cc996c6583341a35679dfc9ee3b0d5b8c31ea285fc119a55"
+            "hash": "d9461bc1961a4822704a1ffa0dadd2a1714808e8826a21e0fd56ee2e3d5e6784"
         }
     },
     "homepage": "https://github.com/JahidGittu/Git-Multiverse",
